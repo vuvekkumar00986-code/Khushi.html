@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Khushi ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:black;
+    overflow:hidden;
+    color:white;
+}
+
+/* 🌌 Night Sky */
+.sky{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:radial-gradient(circle at bottom, #111, #000);
+    overflow:hidden;
+}
+
+/* ✨ Stars */
+.star{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+    animation:twinkle infinite alternate;
+}
+
+@keyframes twinkle{
+    from{opacity:0.2;}
+    to{opacity:1;}
+}
+
+/* 💖 Magic Glow Particles */
+.particle{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:pink;
+    border-radius:50%;
+    animation:floatParticle linear infinite;
+}
+
+@keyframes floatParticle{
+    from{ transform:translateY(0); opacity:1;}
+    to{ transform:translateY(-100vh); opacity:0;}
+}
+
+/* 🎬 Scene Container */
+.scene{
+    position:absolute;
+    text-align:center;
+    opacity:0;
+    transform:scale(0.8);
+    transition:2s;
+}
+
+/* 🤗 Hug */
+.hug{
+    font-size:120px;
+    animation:heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat{
+    0%{transform:scale(1);}
+    25%{transform:scale(1.15);}
+    50%{transform:scale(1);}
+    75%{transform:scale(1.15);}
+    100%{transform:scale(1);}
+}
+
+/* 💬 Dialogue */
+.dialogue{
+    margin-top:20px;
+    font-size:26px;
+    max-width:700px;
+    line-height:1.6;
+    opacity:0.9;
+    text-shadow:0 0 20px rgba(255,255,255,0.3);
+    animation:fadeIn 3s ease forwards;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* 💍 Proposal */
+.proposal{
+    font-size:38px;
+    margin-top:20px;
+    animation:glow infinite alternate 2s;
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px white;}
+    to{ text-shadow:0 0 30px pink;}
+}
+
+.ring{
+    font-size:90px;
+    margin-top:20px;
+    animation:ringAnim 2s infinite;
+}
+
+@keyframes ringAnim{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+    100%{transform:scale(1);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sky" id="sky"></div>
+
+<!-- Hug Scene -->
+<div class="scene" id="hugScene">
+    <div class="hug">🤗</div>
+    <div class="dialogue">
+        "Kh
